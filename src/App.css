@@ -1,0 +1,13 @@
+/* App.css */
+html, body, #root {
+  height: 100%;     /* ensures the container takes full screen */
+  margin: 0;        /* remove browser default margin */
+  padding: 0;
+}
+
+.app-container {
+  display: flex;
+  justify-content: center; /* horizontal */
+  align-items: center;     /* vertical */
+  height: 100vh;           /* full viewport height */
+}
